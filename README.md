@@ -58,7 +58,7 @@ I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend arch
   <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 </p>
 
-`HTML5` `CSS3` `JavaScript` `React`
+`HTML5` `CSS3` `JavaScript` `Anguler`
 
 ### 🛠️ Tools & Development
 
@@ -67,6 +67,42 @@ I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend arch
 </p>
 
 `Git` `GitHub` `Eclipse` `VS Code` `IntelliJ IDEA` `Postman` `Swagger`
+
+---
+---
+
+## 💼 Internship Experience
+
+### 🧑‍💻 Java Backend Developer Intern
+
+***Commissioner Office** · Chhatrapati Sambhajinagar  
+📅 **Feb 2026 – Jun 2026**
+
+During my internship, I worked on backend development and gained practical experience in designing and developing Java-based applications.
+
+### 🔧 Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,postman&theme=dark" />
+</p>
+
+`Java` `Spring Boot` `Spring Security` `JPA/Hibernate` `MySQL` `REST APIs` `JWT` `Git` `GitHub` `Postman`
+
+### 🚀 Key Responsibilities
+
+- ☕ Developed backend functionality using **Java and Spring Boot**
+- 🔌 Designed and tested **RESTful APIs**
+- 🗄️ Worked with **MySQL database** and relational data
+- 🔄 Implemented backend business logic using **JPA/Hibernate**
+- 🔐 Worked with **authentication and authorization**
+- 🧪 Tested and debugged APIs using **Postman**
+- 🌿 Used **Git and GitHub** for version control and source-code management
+- 🛠️ Participated in debugging, troubleshooting, and improving application functionality
+- 📚 Followed software development practices and gained experience working with real-world application requirements
+
+### 🎯 Internship Outcome
+
+Gained practical experience in **backend development, API development, database integration, debugging, version control, and software engineering practices**, while strengthening my foundation as a Java Backend Developer.
 
 ---
 
@@ -143,7 +179,35 @@ A database-driven application designed to manage books, users, and online book-s
 - ⚙️ Backend business logic
 
 ---
+## 💰 Daily Budget Planner
 
+**Personal Budget & Expense Management Application**
+
+An academic project developed during my **MCA 2nd Semester** to help users manage their daily budget, track expenses, and organize financial information in a simple and structured way.
+
+### 🎓 Academic Project
+
+**MCA – 2nd Semester**
+
+### 🔧 Technologies
+
+`HTML` `CSS` `Java` `Spring Boot` `JPA/Hibernate` `MySQL`
+
+### ✨ Key Features
+
+- 💰 Daily budget management
+- 🧾 Expense tracking
+- 📊 Organized financial information
+- 🗄️ Database-based data management
+- 🔌 Backend API integration
+- 👤 User-oriented application functionality
+- 📈 Simple and structured budget monitoring
+
+### 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in **Java development, Spring Boot, database integration, JPA/Hibernate, backend logic, and application development**.
+
+---
 ## 🧠 What I Enjoy Working On
 
 ```text
