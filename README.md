@@ -8,35 +8,42 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Java+Backend+Developer;Spring+Boot+%7C+Hibernate+%7C+JPA;REST+APIs+%7C+MySQL+%7C+JWT;Building+Practical+%26+Scalable+Applications;Always+Learning+%7C+Always+Building" alt="Typing animation"/>
 </p>
 
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/REST%20APIs-informational?style=flat"/></a>
+</p>
+
 ---
 
 ## 👋 About Me
 
-Hi, I'm **Rohan Patil**, a passionate **Java Backend Developer** with a strong interest in building reliable, secure, and maintainable software applications.
+Hi, I'm **Rohan Patil**, a Java Backend Developer focused on building reliable, secure, and maintainable software applications.
 
-I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend architecture**, while continuously improving my problem-solving and software engineering skills.
+I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend architecture**, and I'm always looking to sharpen my problem-solving and software engineering skills.
 
-🎓 MCA Postgraduate  
-💻 Focused on Backend Development & Java Technologies  
-🌱 Currently strengthening my knowledge of Spring Boot, Spring Security, REST APIs, SQL & System Design  
-🚀 Interested in building real-world and scalable applications
+- 🎓 MCA Postgraduate
+- 💻 Focused on backend development and Java technologies
+- 🌱 Currently deepening my knowledge of Spring Boot, Spring Security, REST APIs, SQL, and system design
+- 🚀 Interested in building real-world, scalable applications
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institution | Year | Result |
-|---|---|---:|---:|
-| 🎓 **MCA** | Dr. Babasaheb Ambedkar Marathwada University | 2024 – 2026 | **CGPA: 7.50** |
-| 🎓 **B.Sc.** | Dr. Babasaheb Ambedkar Marathwada University | 2020 – 2023 | **66%** |
-| 📚 **Class XII** | Maharashtra State Board | 2022 | **67%** |
-| 📚 **Class X** | Maharashtra State Board | 2021 | **75%** |
+| Degree | Institution | Duration | Result |
+|---|---|---|---|
+| **Master of Computer Applications (MCA)** | Dr. Babasaheb Ambedkar Marathwada University, Chh. Sambhajinagar | Sept 2024 – Jul 2026 | 9.0 CGPA |
+| **Bachelor of Science (BSc)** | Dr. Babasaheb Ambedkar Marathwada University, Chh. Sambhajinagar | Sept 2020 – Mar 2023 | 66% |
+| **Higher Secondary Certificate (HSC)** | SSMM College, Pachora, Dist. Jalgaon | Jun 2018 – Mar 2020 | 67% |
+| **Secondary School Certificate (SSC)** | SGS High School, Pachora, Dist. Jalgaon | Jun 2017 – Mar 2018 | 75.80% |
 
 ---
 
 ## 💻 Technical Skills
 
-### ☕ Backend & Java Ecosystem
+**Backend & Java Ecosystem**
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=dark" />
@@ -44,7 +51,7 @@ I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend arch
 
 `Java` `Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `REST APIs` `JWT` `Maven`
 
-### 🗄️ Database & Data
+**Database & Data**
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,redis&theme=dark" />
@@ -52,15 +59,15 @@ I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend arch
 
 `MySQL` `SQL` `Database Design` `Database Schema` `Relational Databases` `JPA`
 
-### 🌐 Frontend
+**Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular&theme=dark" />
 </p>
 
-`HTML5` `CSS3` `JavaScript` `Anguler`
+`HTML5` `CSS3` `JavaScript` `TypeScript` `Angular`
 
-### 🛠️ Tools & Development
+**Tools & Development**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman&theme=dark" />
@@ -69,18 +76,17 @@ I enjoy working with **Java, Spring Boot, REST APIs, databases, and backend arch
 `Git` `GitHub` `Eclipse` `VS Code` `IntelliJ IDEA` `Postman` `Swagger`
 
 ---
----
 
 ## 💼 Internship Experience
 
-### 🧑‍💻 Java Backend Developer Intern
+### Java Backend Developer Intern
 
-***Commissioner Office** · Chhatrapati Sambhajinagar  
-📅 **Feb 2026 – Jun 2026**
+**Commissioner Office** · Chhatrapati Sambhajinagar
+📅 Feb 2026 – Jun 2026
 
-During my internship, I worked on backend development and gained practical experience in designing and developing Java-based applications.
+During my internship, I worked on backend development and gained hands-on experience designing and building Java-based applications.
 
-### 🔧 Technologies & Tools
+**Technologies & Tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,postman&theme=dark" />
@@ -88,42 +94,35 @@ During my internship, I worked on backend development and gained practical exper
 
 `Java` `Spring Boot` `Spring Security` `JPA/Hibernate` `MySQL` `REST APIs` `JWT` `Git` `GitHub` `Postman`
 
-### 🚀 Key Responsibilities
+**Key Responsibilities**
 
-- ☕ Developed backend functionality using **Java and Spring Boot**
-- 🔌 Designed and tested **RESTful APIs**
-- 🗄️ Worked with **MySQL database** and relational data
-- 🔄 Implemented backend business logic using **JPA/Hibernate**
-- 🔐 Worked with **authentication and authorization**
-- 🧪 Tested and debugged APIs using **Postman**
-- 🌿 Used **Git and GitHub** for version control and source-code management
+- ☕ Developed backend functionality using Java and Spring Boot
+- 🔌 Designed and tested RESTful APIs
+- 🗄️ Worked with a MySQL database and relational data
+- 🔄 Implemented backend business logic using JPA/Hibernate
+- 🔐 Worked with authentication and authorization
+- 🧪 Tested and debugged APIs using Postman
+- 🌿 Used Git and GitHub for version control and source-code management
 - 🛠️ Participated in debugging, troubleshooting, and improving application functionality
-- 📚 Followed software development practices and gained experience working with real-world application requirements
+- 📚 Followed software development best practices while working with real-world requirements
 
-### 🎯 Internship Outcome
-
-Gained practical experience in **backend development, API development, database integration, debugging, version control, and software engineering practices**, while strengthening my foundation as a Java Backend Developer.
+**Outcome:** Gained practical experience in backend development, API development, database integration, debugging, version control, and software engineering practices — strengthening my foundation as a Java Backend Developer.
 
 ---
 
-# 🚀 Projects
+## 🚀 Projects
 
-## 🛡️ CSN City Duty App
-
+### 🛡️ CSN City Duty App
 **Smart Police Duty Management & Monitoring System**
 
-A backend-focused application designed for police duty management, attendance tracking, duty assignment, monitoring, and emergency response.
+A backend-focused application for police duty management, attendance tracking, duty assignment, monitoring, and emergency response.
 
-### 🔧 Technologies
+**Technologies:** `Java` `Spring Boot` `Spring Security` `JWT` `JPA/Hibernate` `MySQL` `REST APIs` `Postman`
 
-`Java` `Spring Boot` `Spring Security` `JWT` `JPA/Hibernate` `MySQL` `REST APIs` `Postman`
-
-### ✨ Key Features
-
+**Key Features**
 - 🔐 JWT-based authentication
-- 👮 Officer & Admin management
-- 📅 Automatic duty assignment
-- 🔄 Duty rotation
+- 👮 Officer & admin management
+- 📅 Automatic duty assignment and rotation
 - 📍 Zone-based duty management
 - 🕐 Attendance check-in/check-out
 - 📊 Admin dashboard & monitoring
@@ -134,19 +133,15 @@ A backend-focused application designed for police duty management, attendance tr
 
 ---
 
-## 🏍️ RideSplit
-
+### 🏍️ RideSplit
 **In-City Bike Pooling & Fuel-Cost Sharing Platform**
 
-A ride-pooling platform designed to connect people travelling along similar routes and enable fuel-cost sharing between riders and pillions.
+A ride-pooling platform that connects people travelling along similar routes to share fuel costs.
 
-### 🔧 Technologies
+**Technologies:** `Java` `Spring Boot` `JPA/Hibernate` `MySQL` `REST APIs`
 
-`Java` `Spring Boot` `JPA/Hibernate` `MySQL` `REST APIs`
-
-### ✨ Core Concepts
-
-- 🏍️ Rider & Pillion roles
+**Core Concepts**
+- 🏍️ Rider & pillion roles
 - 🚗 Vehicle management
 - 📍 Route-aware ride matching
 - 📅 Ride creation & booking
@@ -156,22 +151,18 @@ A ride-pooling platform designed to connect people travelling along similar rout
 - 🆘 SOS & safety features
 - 💬 Ride-based communication
 
-> 🚧 RideSplit is currently under development, with features being implemented incrementally.
+> 🚧 Currently under development — features are being implemented incrementally.
 
 ---
 
-## 📚 Online Book Store
+### 📚 Online Book Store
+**Backend-Oriented Online Book Store Application**
 
-**Backend-oriented Online Book Store Application**
+A database-driven application for managing books, users, and online book-store operations.
 
-A database-driven application designed to manage books, users, and online book-store operations.
+**Technologies:** `Java` `Spring Boot` `JPA/Hibernate` `MySQL` `REST APIs`
 
-### 🔧 Technologies
-
-`Java` `Spring Boot` `JPA/Hibernate` `MySQL` `REST APIs`
-
-### ✨ Focus Areas
-
+**Focus Areas**
 - 📚 Book management
 - 👤 User management
 - 🗄️ Database integration
@@ -179,38 +170,63 @@ A database-driven application designed to manage books, users, and online book-s
 - ⚙️ Backend business logic
 
 ---
-## 💰 Daily Budget Planner
 
+### 💰 Daily Budget Planner
 **Personal Budget & Expense Management Application**
 
-An academic project developed during my **MCA 2nd Semester** to help users manage their daily budget, track expenses, and organize financial information in a simple and structured way.
+An academic project built during my **MCA 2nd Semester** to help users manage their daily budget, track expenses, and organize financial information in a simple, structured way.
 
-### 🎓 Academic Project
+**Technologies:** `HTML` `CSS` `Java` `Spring Boot` `JPA/Hibernate` `MySQL`
 
-**MCA – 2nd Semester**
-
-### 🔧 Technologies
-
-`HTML` `CSS` `Java` `Spring Boot` `JPA/Hibernate` `MySQL`
-
-### ✨ Key Features
-
+**Key Features**
 - 💰 Daily budget management
 - 🧾 Expense tracking
 - 📊 Organized financial information
-- 🗄️ Database-based data management
+- 🗄️ Database-backed data management
 - 🔌 Backend API integration
 - 👤 User-oriented application functionality
-- 📈 Simple and structured budget monitoring
+- 📈 Simple, structured budget monitoring
 
-### 🎯 Learning Outcomes
-
-Through this project, I gained practical experience in **Java development, Spring Boot, database integration, JPA/Hibernate, backend logic, and application development**.
+**Learning Outcomes:** Gained practical experience in Java development, Spring Boot, database integration, JPA/Hibernate, backend logic, and application development.
 
 ---
+
+### 🏥 Health Care Database System
+**Healthcare Records & Database Management System**
+
+A relational database system built with MySQL to efficiently manage and organize healthcare records.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+</p>
+
+**Technologies:** `MySQL` `SQL` `Relational Database Design`
+
+**Key Features**
+- 👤 Patient information management
+- 📋 Medical history tracking
+- 🧪 Diagnostic test records
+- 🏥 Procedure record management
+- 🗄️ Structured healthcare data organization
+- 🔐 Data integrity and consistency
+- ⚡ Efficient data storage and retrieval
+
+**Learning Outcomes:** Gained practical experience in relational database design, data organization, data integrity, and efficient data retrieval using MySQL.
+
+---
+
+## 📜 Certifications
+
+- ☕ **Full Stack Diploma in Java** — First Bit Solutions
+- ☁️ **Cloud Computing** — Google
+- 📊 **Power BI Certification** — Microsoft
+- 🔐 **Cybersecurity** — Honeywell
+
+---
+
 ## 🧠 What I Enjoy Working On
 
-```text
+```
 ☕ Java Backend Development
         ↓
 🌱 Spring Boot Applications
@@ -224,3 +240,4 @@ Through this project, I gained practical experience in **Java development, Sprin
 🏗️ Application Architecture
         ↓
 🚀 Scalable Software
+```
